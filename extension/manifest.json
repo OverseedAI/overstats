@@ -3,6 +3,7 @@
   "name": "Overstats",
   "version": "0.1.0",
   "description": "See views, bookmarks, quotes and like rate while scrolling X.",
+  "homepage_url": "https://overseed.ai/overstats/",
   "content_scripts": [
     {
       "matches": ["https://x.com/*"],

@@ -31,8 +31,8 @@ Already installed? Refresh [X](https://x.com/) and scroll. There’s nothing to 
 
 **Why don’t I see any stats?** Refresh X first. If that doesn’t help, open your browser’s Extensions page, check that Overstats is enabled and allowed on x.com, then reload the extension and refresh X. If you moved the folder, load it again from its new location.
 
-**What stays private?** Overstats reads the numbers X already sends to your tab. It makes no requests of its own and saves nothing to disk. You don’t need an Overstats account or API key. [Read the privacy policy](store/privacy.html).
+**What stays private?** Overstats reads the numbers X already sends to your tab. It makes no requests of its own and saves nothing to disk. You don’t need an Overstats account or API key. [Read the privacy policy](https://overseed.ai/overstats/privacy).
 
 **How do I turn it off?** Switch off Overstats on the Extensions page and refresh X.
 
-[Testing and packaging](store/README.md)
+[Overstats homepage](https://overseed.ai/overstats/) · [Get help](https://overseed.ai/overstats/#support) · [Testing and packaging](store/README.md)
