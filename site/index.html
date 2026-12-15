@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Overstats · See post views on X as you scroll</title>
+    <meta
+      name="description"
+      content="See views, bookmarks, quotes and like rate below posts on X. Learn how Overstats works and get help."
+    />
+    <link rel="icon" href="/icon.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <link rel="canonical" href="https://overstats.overseed.ai/" />
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/"
+        ><img src="/icon.svg" alt="" width="40" height="40" />Overstats</a
+      >
+      <nav><a href="#support">Support</a><a href="/privacy">Privacy</a></nav>
+    </header>
+    <main>
+      <section class="intro">
+        <div>
+          <p class="label">Chrome extension for X</p>
+          <h1>
+            See post views<br />
+            as you scroll.
+          </h1>
+          <p>
+            Overstats puts views, bookmarks, quotes and like rate below each
+            post on X. Compare posts right in your timeline, on profiles or in
+            search results.
+          </p>
+          <a class="help" href="#support"
+            >How it works <span aria-hidden="true">↓</span></a
+          >
+        </div>
+        <figure>
+          <div class="controls">
+            <span>Sample post</span
+            ><label
+              ><input
+                type="checkbox"
+                checked
+                id="enabled"
+                role="switch"
+              />Overstats</label
+            >
+          </div>
+          <div class="post">
+            <div class="author">
+              <span class="avatar">M</span><strong>Mira Chen</strong> @miramakes
+              · 2h
+            </div>
+            <p>
+              I turned a week of walking routes into a print. You can tell
+              exactly where I stop for coffee.
+            </p>
+            <div
+              class="actions"
+              aria-label="14 replies, 32 reposts and 260 likes"
+            >
+              <span
+                ><svg viewBox="0 0 24 24">
+                  <path
+                    d="M20 11a8 8 0 0 1-8 8l-6 3 1-4a8 8 0 1 1 13-7Z"
+                  /></svg
+                >14</span
+              >
+              <span
+                ><svg viewBox="0 0 24 24">
+                  <path
+                    d="M2 8l4-4 4 4M6 4v12q0 3 3 3h3m10-3-4 4-4-4m4 4V8q0-3-3-3h-3"
+                  /></svg
+                >32</span
+              >
+              <span
+                ><svg viewBox="0 0 24 24">
+                  <path d="M12 21C-8 8 6-2 12 6c6-8 20 2 0 15Z" /></svg
+                >260</span
+              >
+              <svg viewBox="0 0 24 24">
+                <path d="M6 3h12v18l-6-4-6 4Z" />
+              </svg>
+            </div>
+            <div class="stats">
+              <span title="12,417 views"><b>12.4K</b> views</span
+              ><span title="83 bookmarks"><b>83</b> bookmarks</span
+              ><span title="6 quotes"><b>6</b> quotes</span
+              ><span title="260 likes ÷ 12,417 views"
+                ><b>2.09%</b> like rate</span
+              >
+            </div>
+          </div>
+          <figcaption>
+            <span class="on"
+              >Overstats adds the four numbers below the buttons.</span
+            ><span class="off">Turn on Overstats to see the extra stats.</span>
+          </figcaption>
+        </figure>
+      </section>
+      <section id="support">
+        <h2>How Overstats works</h2>
+        <details open>
+          <summary>Where can I get Overstats?</summary>
+          <p>
+            The Chrome Web Store release is in preparation. If you already have
+            a copy, you can use it in Chrome or Dia.
+          </p>
+        </details>
+        <details>
+          <summary>How do I get started?</summary>
+          <p>
+            Once installed, refresh any open x.com tabs. Look below the reply
+            and like buttons. There’s no separate account or setup.
+          </p>
+        </details>
+        <details>
+          <summary>What does like rate mean?</summary>
+          <p>
+            It’s likes divided by views, shown as a percentage. If a post has 20
+            likes and 1,000 views, its like rate is 2%. Repeat views count.
+            Hover over the percentage to see both numbers.
+          </p>
+        </details>
+        <details>
+          <summary>Why is a number missing?</summary>
+          <p>
+            Overstats shows the counts X supplies. It skips missing numbers and
+            avoids repeating views when X already displays them. Reposts use the
+            original post’s numbers.
+          </p>
+        </details>
+        <details>
+          <summary>What if no stats appear?</summary>
+          <p>
+            Open your browser’s Extensions page and check that Overstats is
+            enabled and allowed on x.com. Refresh X. If you still need help,
+            email us with your browser version and a description of what you
+            see.
+          </p>
+        </details>
+        <details>
+          <summary>Where does my data go?</summary>
+          <p>
+            Overstats works in your tab using data X already sent. It makes no
+            requests of its own. Refreshing or closing the tab clears its cache.
+            <a href="/privacy">Read the privacy policy</a>.
+          </p>
+        </details>
+        <p>
+          Need help?
+          <a href="mailto:hal@overseed.ai?subject=Overstats%20support"
+            >Email Overstats support</a
+          >
+        </p>
+      </section>
+    </main>
+    <footer>
+      <a href="/">Overseed AI</a><a href="/privacy">Privacy policy</a>
+    </footer>
+  </body>
+</html>
