@@ -13,7 +13,7 @@ The package command builds a new ZIP from the manifest and its declared assets, 
 
 ## Before submission
 
-1. Check the [homepage](https://overseed.ai/overstats/), [support section](https://overseed.ai/overstats/#support) and [privacy policy](https://overseed.ai/overstats/privacy) while signed out. The public pages live in the overseed.ai repository under `public/overstats/`.
+1. Check the [homepage](https://overstats.overseed.ai/), [support section](https://overstats.overseed.ai/#support) and [privacy policy](https://overstats.overseed.ai/privacy) while signed out. The standalone Cloudflare Worker serves only [site/](../site/) from this repository’s main branch. Run `node test/site.js` locally and `TEST_LIVE=1 node test/site.js` after deployment. Update the availability notice on the homepage when the store listing goes live.
 2. In the [developer dashboard](https://chrome.google.com/webstore/devconsole/), verify the publisher and check for an existing Overstats item before creating one. Upload only the versioned ZIP. For an update, increase the manifest version first.
 3. Paste the [listing draft](listing.md). Use dark.png and light.png for screenshots, small.png and marquee.png for promotional tiles. The 128 px icon is in the ZIP.
 4. Copy the homepage, support and privacy URLs from the listing draft into their respective fields. Review the data disclosures, reviewer instructions, publisher contact and distribution settings. Confirm the developer certifications before submitting. Use deferred publishing if you want manual release after approval.

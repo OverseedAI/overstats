@@ -3,8 +3,8 @@
 - **Language** English (United States)
 - **Category** Social Media & Networking
 - **Summary** See views, bookmarks, quotes and like rate while scrolling X.
-- **Homepage** https://overseed.ai/overstats/
-- **Support** https://overseed.ai/overstats/#support
+- **Homepage** https://overstats.overseed.ai/
+- **Support** https://overstats.overseed.ai/#support
 
 ## Description
 
@@ -32,7 +32,7 @@ Overstats is an independent extension by Overseed AI. It is not affiliated with 
 
 **Data handling** Website content is processed locally. The extension reads post links, IDs and counts to calculate and display statistics. It keeps at most 3,000 entries in page memory. It does not transmit data, profile users, save browsing history, sell data or use data for advertising or credit decisions. Disclose local website content processing and check the current dashboard wording before certifying.
 
-**Privacy policy** https://overseed.ai/overstats/privacy
+**Privacy policy** https://overstats.overseed.ai/privacy
 
 ## Reviewer instructions
 
