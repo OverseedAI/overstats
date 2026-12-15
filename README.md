@@ -1,21 +1,38 @@
 # Overstats
 
-Overstats adds a small row below the action buttons on X timeline, profile and search posts. Hover a count for the exact number.
+See how many views a post has **without opening it**. Overstats puts views, bookmarks, quotes and like rate just below the buttons on X. It works on your timeline, on profiles and in search results.
 
-**12.4K** views　 **83** bookmarks　 **6** quotes　 **2.1%** like rate
+![Three sample posts with their stats shown inline](store/dark.png)
 
-Like rate divides likes by views, including repeat views. It is not X's engagement rate. Missing counts are omitted, zero counts are shown, and native inline views take precedence. Reposts show the original post's numbers.
+## Get started
 
-## Install in Dia or Chrome
+Already installed? Refresh [X](https://x.com/) and scroll. There’s nothing to configure.
 
-1. Open `dia://extensions/` or `chrome://extensions/` in the profile you use for X.
-2. Enable **Developer mode**, select **Load unpacked**, and choose the `extension` directory in this checkout. Keep that directory in place.
-3. Reload x.com. After updating the checkout, click **Reload** on the extension card and refresh X.
+### Install from a ZIP
 
-## Data and limits
+1. Unzip Overstats and move the folder somewhere you’ll keep it. Chrome needs the files to stay there.
+2. In the browser profile where you use X, open `chrome://extensions` in Chrome or `dia://extensions` in Dia.
+3. Turn on **Developer mode** and click **Load unpacked**.
+4. Choose the folder that contains `manifest.json`. If you downloaded the whole project, choose the **extension** folder inside it.
+5. Refresh any open X tabs.
 
-Only runs on https://x.com. A page script observes X's GraphQL responses via fetch and XMLHttpRequest. It keeps up to 3,000 sets of numeric counts keyed by post ID in tab memory. No external requests, storage, API key or account setup. The script matches posts by timestamp link, so it skips cards without that link. Counts reflect the last response seen for a post. Changes to X's markup or response format can break the display.
+## Read the numbers
 
-## Tests
+**Hover over a count** to see the full number. For example, 12.4K views might mean 12,417 views.
 
-Run `docker compose run --rm test` for the parser and rate tests. For the isolated browser test use `pnpm install --frozen-lockfile` and `pnpm test:browser` with CHROMIUM set to a Chrome for Testing executable. This loads the actual extension against simulated X responses with no account required.
+- **Views** count how often the post was seen. Repeat views count too.
+- **Bookmarks** show how many times people saved the post. You won’t see who saved it.
+- **Quotes** count reposts with commentary.
+- **Like rate** is likes divided by views. A post with 20 likes and 1,000 views has a 2% like rate. Hover over the percentage to see both numbers.
+
+## Questions
+
+**Why is a number missing?** Overstats skips numbers X leaves out and shows zero when X reports zero. If X already shows views, you’ll see them in their usual spot. Reposts show the original post’s stats.
+
+**Why don’t I see any stats?** Refresh X first. If that doesn’t help, open your browser’s Extensions page, check that Overstats is enabled and allowed on x.com, then reload the extension and refresh X. If you moved the folder, load it again from its new location.
+
+**What stays private?** Overstats reads the numbers X already sends to your tab. It makes no requests of its own and saves nothing to disk. You don’t need an Overstats account or API key. [Read the privacy policy](store/privacy.html).
+
+**How do I turn it off?** Switch off Overstats on the Extensions page and refresh X.
+
+[Testing and packaging](store/README.md)

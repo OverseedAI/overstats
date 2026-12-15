@@ -1,7 +1,7 @@
 import { chromium } from "playwright";
 import { resolve } from "node:path";
 import assert from "node:assert/strict";
-const dir = resolve("extension");
+const dir = resolve(process.argv[2] ?? "extension");
 const ctx = await chromium.launchPersistentContext("", {
   channel: "chromium",
   headless: true,
