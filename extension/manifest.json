@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Overstats",
+  "version": "0.1.0",
+  "description": "See views, bookmarks, quotes and like rate while scrolling X.",
+  "content_scripts": [
+    {
+      "matches": ["https://x.com/*"],
+      "js": ["stats.js"],
+      "css": ["stats.css"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ]
+}
