@@ -1,24 +1,19 @@
 # Overstats
 
-See how many views a post has **without opening it**. Overstats puts views, bookmarks, quotes and like rate just below the buttons on X. It works on your timeline, on profiles and in search results.
+See views, bookmarks, quotes and like rate under posts on X. Compare posts as you scroll through your timeline, a profile or search results.
 
-![Three sample posts with their stats shown inline](store/dark.png)
+**[Add to Chrome](https://chromewebstore.google.com/detail/overstats/pkopoafkkenneeejffgjobhbjmakjjik)** from the Chrome Web Store, then refresh your open [X tabs](https://x.com/). Overstats also works in Dia. You don’t need an Overstats account or API key.
 
-## Get started
+[Try the interactive example](https://overstats.overseed.ai/) to see what changes when you switch Overstats on and off.
 
-Already installed? Refresh [X](https://x.com/) and scroll. There’s nothing to configure.
-
-### Install from a ZIP
-
-1. Unzip Overstats and move the folder somewhere you’ll keep it. Chrome needs the files to stay there.
-2. In the browser profile where you use X, open `chrome://extensions` in Chrome or `dia://extensions` in Dia.
-3. Turn on **Developer mode** and click **Load unpacked**.
-4. Choose the folder that contains `manifest.json`. If you downloaded the whole project, choose the **extension** folder inside it.
-5. Refresh any open X tabs.
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="store/light.png">
+  <img alt="Three sample X posts with views, bookmarks, quotes and like rate below each post" src="store/dark.png">
+</picture>
 
 ## Read the numbers
 
-**Hover over a count** to see the full number. For example, 12.4K views might mean 12,417 views.
+Hover over a count to see the full number. For example, 12.4K views might mean 12,417 views.
 
 - **Views** count how often the post was seen. Repeat views count too.
 - **Bookmarks** show how many times people saved the post. You won’t see who saved it.
@@ -27,12 +22,27 @@ Already installed? Refresh [X](https://x.com/) and scroll. There’s nothing to 
 
 ## Questions
 
+**Already installed from a ZIP?** Disable the unpacked copy on your browser’s Extensions page before installing from the store. Refresh X so only one copy runs.
+
 **Why is a number missing?** Overstats skips numbers X leaves out and shows zero when X reports zero. If X already shows views, you’ll see them in their usual spot. Reposts show the original post’s stats.
 
-**Why don’t I see any stats?** Refresh X first. If that doesn’t help, open your browser’s Extensions page, check that Overstats is enabled and allowed on x.com, then reload the extension and refresh X. If you moved the folder, load it again from its new location.
+**Why don’t I see any stats?** Check that Overstats is enabled and allowed on x.com, then refresh X. [Get help](https://overstats.overseed.ai/#support) if the numbers still don’t appear.
 
-**What stays private?** Overstats reads the numbers X already sends to your tab. It makes no requests of its own and saves nothing to disk. You don’t need an Overstats account or API key. [Read the privacy policy](https://overstats.overseed.ai/privacy).
+**What stays private?** Overstats reads the numbers X already sends to your tab. It makes no requests of its own and saves nothing to disk. Refreshing or closing the tab clears the cache. [Read the privacy policy](https://overstats.overseed.ai/privacy).
 
 **How do I turn it off?** Switch off Overstats on the Extensions page and refresh X.
 
-[Overstats homepage](https://overstats.overseed.ai/) · [Get help](https://overstats.overseed.ai/#support) · [Testing and packaging](store/README.md)
+## Development
+
+<details>
+<summary>Load an unpacked copy from source or a ZIP</summary>
+
+1. Clone this repository or unzip the package into a folder you’ll keep. Your browser needs the files to stay there.
+2. In the profile where you use X, open `chrome://extensions` in Chrome or `dia://extensions` in Dia. Disable any other copy of Overstats.
+3. Turn on **Developer mode** and click **Load unpacked**.
+4. Choose the folder containing `manifest.json`. In this repository, that’s [extension/](extension/).
+5. Refresh any open X tabs.
+
+</details>
+
+See [testing and packaging](store/README.md) to run the checks or prepare an update.

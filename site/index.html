@@ -3,11 +3,32 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Overstats · See post views on X as you scroll</title>
+    <title>Overstats — See post views on X as you scroll</title>
     <meta
       name="description"
-      content="See views, bookmarks, quotes and like rate below posts on X. Learn how Overstats works and get help."
+      content="Add Overstats to Chrome to see views, bookmarks, quotes and like rate under posts on X. Compare posts without leaving your timeline."
     />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://overstats.overseed.ai/" />
+    <meta
+      property="og:title"
+      content="Overstats — See post views as you scroll"
+    />
+    <meta
+      property="og:description"
+      content="See views, bookmarks, quotes and like rate under posts on X with Overstats for Chrome."
+    />
+    <meta
+      property="og:image"
+      content="https://overstats.overseed.ai/preview.png"
+    />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="670" />
+    <meta
+      property="og:image:alt"
+      content="Overstats showing views, bookmarks, quotes and like rate under three sample posts on X."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/icon.svg" />
     <link rel="stylesheet" href="/style.css" />
     <link rel="canonical" href="https://overstats.overseed.ai/" />
@@ -17,7 +38,9 @@
       <a class="brand" href="/"
         ><img src="/icon.svg" alt="" width="40" height="40" />Overstats</a
       >
-      <nav><a href="#support">Support</a><a href="/privacy">Privacy</a></nav>
+      <nav aria-label="Help">
+        <a href="#support">Support</a><a href="/privacy">Privacy</a>
+      </nav>
     </header>
     <main>
       <section class="intro">
@@ -28,13 +51,26 @@
             as you scroll.
           </h1>
           <p>
-            Overstats puts views, bookmarks, quotes and like rate below each
-            post on X. Compare posts right in your timeline, on profiles or in
-            search results.
+            Overstats shows views, bookmarks, quotes and like rate under posts
+            on X. Compare posts in your timeline, on profiles and in search
+            results.
           </p>
-          <a class="help" href="#support"
-            >How it works <span aria-hidden="true">↓</span></a
-          >
+          <div class="links">
+            <a
+              class="install"
+              href="https://chromewebstore.google.com/detail/overstats/pkopoafkkenneeejffgjobhbjmakjjik"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" />
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 8h9.16M8.54 14 3.96 6.07M15.46 14l-4.58 7.93" />
+              </svg>
+              Add to Chrome
+            </a>
+            <a class="help" href="#support"
+              >How it works <span aria-hidden="true">↓</span></a
+            >
+          </div>
         </div>
         <figure>
           <div class="controls">
@@ -50,8 +86,9 @@
           </div>
           <div class="post">
             <div class="author">
-              <span class="avatar">M</span><strong>Mira Chen</strong> @miramakes
-              · 2h
+              <span class="avatar" aria-hidden="true">M</span>
+              <strong>Mira Chen</strong> @miramakes
+              <time datetime="PT2H">2h</time>
             </div>
             <p>
               I turned a week of walking routes into a print. You can tell
@@ -103,17 +140,22 @@
       <section id="support">
         <h2>How Overstats works</h2>
         <details open>
-          <summary>Where can I get Overstats?</summary>
+          <summary>How do I install Overstats?</summary>
           <p>
-            The Chrome Web Store release is in preparation. If you already have
-            a copy, you can use it in Chrome or Dia.
+            In Chrome or Dia, install
+            <a
+              href="https://chromewebstore.google.com/detail/overstats/pkopoafkkenneeejffgjobhbjmakjjik"
+              >Overstats from the Chrome Web Store</a
+            >. Refresh any open X tabs to see the numbers below each post. You
+            don’t need a separate account or API key.
           </p>
         </details>
         <details>
-          <summary>How do I get started?</summary>
+          <summary>What if I installed Overstats from a ZIP?</summary>
           <p>
-            Once installed, refresh any open x.com tabs. Look below the reply
-            and like buttons. There’s no separate account or setup.
+            Disable the unpacked copy on your browser’s Extensions page before
+            installing the store version. That way only one copy runs, and your
+            browser keeps it up to date.
           </p>
         </details>
         <details>
@@ -158,7 +200,14 @@
       </section>
     </main>
     <footer>
-      <a href="/">Overseed AI</a><a href="/privacy">Privacy policy</a>
+      <span
+        >Built by <a href="https://halshin.com">Hal Shin</a> at
+        <a href="https://overseed.ai">Overseed AI</a></span
+      >
+      <nav aria-label="Project">
+        <a href="https://github.com/OverseedAI/overstats">GitHub</a>
+        <a href="/privacy">Privacy policy</a>
+      </nav>
     </footer>
   </body>
 </html>
