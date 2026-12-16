@@ -1,4 +1,8 @@
-# Chrome Web Store release
+# Chrome Web Store updates
+
+[Overstats is available in the Chrome Web Store](https://chromewebstore.google.com/detail/overstats/pkopoafkkenneeejffgjobhbjmakjjik). Use the existing Overseed AI listing for updates.
+
+## Test and package
 
 Run these commands at the project root with Node 24, pnpm 10 and zip/unzip. Set `CHROMIUM` to a Chrome for Testing executable if Playwright’s bundled browser is unavailable.
 
@@ -9,13 +13,17 @@ pnpm test:browser
 pnpm store:package
 ```
 
-The package command builds a new ZIP from the manifest and its declared assets, checks its contents and runs the browser test on an extracted copy. It writes to `dist/`. To regenerate icons and store images with sample data, run `pnpm store:artwork` before packaging. Review the PNGs and commit any changes. The icons are checked in so Chrome can load the extension during capture.
+The package command builds a new ZIP from the manifest and its declared assets, checks its contents and runs the browser test on an extracted copy. It writes to `dist/`. To regenerate icons, store images and the website’s share preview with sample data, run `pnpm store:artwork` before packaging. Review the PNGs and commit any changes. The icons are checked in so Chrome can load the extension during capture.
 
-## Before submission
+## Submit an extension update
 
-1. Check the [homepage](https://overstats.overseed.ai/), [support section](https://overstats.overseed.ai/#support) and [privacy policy](https://overstats.overseed.ai/privacy) while signed out. The standalone Cloudflare Worker serves only [site/](../site/) from this repository’s main branch. Run `node test/site.js` locally and `TEST_LIVE=1 node test/site.js` after deployment. Update the availability notice on the homepage when the store listing goes live.
-2. In the [developer dashboard](https://chrome.google.com/webstore/devconsole/), verify the publisher and check for an existing Overstats item before creating one. Upload only the versioned ZIP. For an update, increase the manifest version first.
-3. Paste the [listing draft](listing.md). Use dark.png and light.png for screenshots, small.png and marquee.png for promotional tiles. The 128 px icon is in the ZIP.
-4. Copy the homepage, support and privacy URLs from the listing draft into their respective fields. Review the data disclosures, reviewer instructions, publisher contact and distribution settings. Confirm the developer certifications before submitting. Use deferred publishing if you want manual release after approval.
+1. Increase the version in `extension/manifest.json` before packaging the update.
+2. Open the existing Overstats item in the [developer dashboard](https://chrome.google.com/webstore/devconsole/). Check that the item ID is `pkopoafkkenneeejffgjobhbjmakjjik` and upload only the versioned ZIP.
+3. Compare the [listing](listing.md) with the new build. Update the description, site links, privacy disclosures and reviewer instructions as needed. The screenshots are `dark.png` and `light.png`, and the promotional tiles are `small.png` and `marquee.png`.
+4. Review publisher contact details, distribution and certifications before submitting. Choose deferred publishing if you want to release manually after approval.
 
-[Chrome packaging](https://developer.chrome.com/docs/webstore/prepare) · [Images](https://developer.chrome.com/docs/webstore/images) · [Privacy](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq)
+## Update the website
+
+The Cloudflare Worker serves [site/](../site/) from the main branch. Run `node test/site.js` locally and `TEST_LIVE=1 node test/site.js` after deployment. Check the [homepage](https://overstats.overseed.ai/), [support section](https://overstats.overseed.ai/#support), [privacy policy](https://overstats.overseed.ai/privacy) and installation links while signed out.
+
+Google documents [packaging](https://developer.chrome.com/docs/webstore/prepare), [store images](https://developer.chrome.com/docs/webstore/images) and [privacy disclosures](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq).

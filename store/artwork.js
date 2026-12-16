@@ -102,12 +102,13 @@ main{width:600px;background:${dark ? "#000" : "white"};border-radius:20px;box-sh
 article{display:flex;gap:12px;padding:20px;border-bottom:1px solid ${dark ? "#282d33" : "#e6ebee"};font-size:15px}
 article:last-child{border:0}section{flex:1}i{border-radius:50%;width:42px;height:42px;color:white;display:grid;place-items:center;font:600 19px Arial}
 section p{line-height:1.34;margin:5px 0 15px}a,section span,footer{color:${dark ? "#8997a5" : "#536471"};text-decoration:none}
+section a{float:right}
 footer{display:flex;align-items:center;justify-content:space-between;font-size:13px}
 svg{vertical-align:middle;margin-right:6px}footer div:nth-child(4){margin-left:35px}footer div:last-child{margin-left:-70px}
 </style><aside><header><img width="48" src="${icon}">Overstats</header>
 <h1>${dark ? "See views as you scroll." : "How often do views turn into likes?"}</h1>
-<p>${dark ? "Read views, bookmarks and quotes right below each post on X." : "Check the like rate on each post. Hover over it to see the exact numbers."}</p><small>Example feed · Sample data</small></aside>
-<main>${samples.map(([letter, name, handle, time, body, , , , likes, replies, reposts], i) => `<article data-testid="tweet"><i style="background:${["#3364b6", "#b54c3e", "#24796e"][i]}">${letter}</i><section><strong>${name}</strong> <span>@${handle} · </span><a href="/${handle}/status/${i + 1}"><time>${time}</time></a><p>${body}</p><footer role="group">${glyphs.map((d, j) => `<div ${j === 0 ? 'data-testid="reply"' : ""}><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="${d}"/></svg>${[replies, reposts, likes, "", ""][j]}</div>`).join("")}</footer></section></article>`).join("")}</main>`;
+<p>${dark ? "Compare views, bookmarks, quotes and like rate under each post on X." : "Check the like rate on each post. Hover over it to see the exact numbers."}</p><small>Example feed with sample data</small></aside>
+<main>${samples.map(([letter, name, handle, time, body, , , , likes, replies, reposts], i) => `<article data-testid="tweet"><i style="background:${["#3364b6", "#b54c3e", "#24796e"][i]}">${letter}</i><section><strong>${name}</strong> <span>@${handle}</span><a href="/${handle}/status/${i + 1}"><time>${time}</time></a><p>${body}</p><footer role="group">${glyphs.map((d, j) => `<div ${j === 0 ? 'data-testid="reply"' : ""}><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="${d}"/></svg>${[replies, reposts, likes, "", ""][j]}</div>`).join("")}</footer></section></article>`).join("")}</main>`;
   }
   await p.setViewportSize({ width: 1280, height: 800 });
   await p.route("**/*", (route) => {
@@ -143,6 +144,13 @@ svg{vertical-align:middle;margin-right:6px}footer div:nth-child(4){margin-left:3
       /12.4K views/,
     );
     await p.screenshot({ path: "store/" + mode + ".png" });
+    if (mode === "dark") {
+      // Share the same feed in a wider social card without the vertical padding.
+      await p.screenshot({
+        path: "site/preview.png",
+        clip: { x: 0, y: 65, width: 1280, height: 670 },
+      });
+    }
   }
 } finally {
   await ctx.close();

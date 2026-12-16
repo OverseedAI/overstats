@@ -1,7 +1,8 @@
-# Overstats · Chrome Web Store draft
+# Overstats on the Chrome Web Store
 
+- **Listing** [Overstats by Overseed AI](https://chromewebstore.google.com/detail/overstats/pkopoafkkenneeejffgjobhbjmakjjik)
 - **Language** English (United States)
-- **Category** Social Media & Networking
+- **Category** Social Networking
 - **Summary** See views, bookmarks, quotes and like rate while scrolling X.
 - **Homepage** https://overstats.overseed.ai/
 - **Support** https://overstats.overseed.ai/#support
